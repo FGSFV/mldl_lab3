@@ -175,4 +175,7 @@ cython_debug/
 
 .idea/ 
  
- 
+dataset/*
+!dataset/.gitkeep
+checkpoints/*.pth
+sample_grid.png
